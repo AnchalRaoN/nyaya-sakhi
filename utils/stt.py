@@ -10,7 +10,7 @@ def _get_model():
     global _model
     if _model is None:
         print("Loading Whisper model (first time only)...")
-        _model = whisper.load_model("small")
+        _model = whisper.load_model("base")
         print("Whisper model loaded successfully.")
     return _model
 
