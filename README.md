@@ -207,3 +207,29 @@ ScriptedBy{Her} 2.0 · Meesho Women's Hackathon 2026
 ---
 
 *Nyaya Sakhi is legal aid, not legal advice. Always consult your nearest District Legal Services Authority (DLSA) for free professional representation.*
+## Run with Docker
+
+### Prerequisites
+- Docker Desktop installed and running.
+
+### Setup
+
+1. Copy `.env.example` to `.env`.
+2. Add your required API keys and environment variables to `.env`.
+3. Build and start the backend:
+
+```bash
+docker compose up --build
+```
+
+4. Open the API documentation:
+
+http://localhost:8000/docs
+
+### Stop the application
+
+Press `Ctrl + C` in the terminal, then run:
+
+```bash
+docker compose down
+```
